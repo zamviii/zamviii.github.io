@@ -1,0 +1,11 @@
+/* 하늘층 안내 페이지 (the.zamvi@gmail.com) */
+:root{--bg:#fdf8f2;--ink:#3d3250;--soft:#76698a;--pink:#e05a83;--card:#ffffff;--line:#efe4ee}
+@media (prefers-color-scheme:dark){:root{--bg:#1f1b29;--ink:#efe8f6;--soft:#b7acc6;--pink:#ff8fb2;--card:#2a2537;--line:#3a3348}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif}
+main{max-width:720px;margin:0 auto;padding:28px 16px 64px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:19px;margin:28px 0 6px}
+.date{color:var(--soft);font-size:14px;margin:0 0 20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 18px;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+a{color:var(--pink)}nav{font-size:14px;margin-bottom:18px}
